@@ -15,6 +15,8 @@ I am a  Professor in the Department of Information Security at Korea University,
 
 ## News
 
+12/2026 - TWO paper accepted in ICLR 2027!
+
 12/2026 - Invited Talk in [Next Capital](https://www.jiachengcap.com/)‘s AI4S on the topic of *Virtual Cells: How far are we from "calculable cells"?*
 
 11/2026 - It's a great honor to receive New Faculty Highlight Award from IEEE BigData 2026 .
