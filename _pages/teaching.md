@@ -6,6 +6,18 @@ author_profile: true
 
 I teach **Secure AI Systems (CYD632)** in the [Department of Information Security](https://security.korea.ac.kr/), Korea University.
 
+<section class="hall-of-fame" aria-labelledby="hall-of-fame-title">
+  <p class="hall-of-fame__eyebrow">Hall of Fame</p>
+  <h2 id="hall-of-fame-title" class="hall-of-fame__heading">2026 Best Project Paper</h2>
+  <a class="hall-of-fame__card" href="/teaching/hall-of-fame/">
+    <span class="hall-of-fame__award">Secure AI Systems (CYD632) · Korea University · Fall 2026</span>
+    <span class="hall-of-fame__paper-title">AccessGuard: Employee Access Management Agent</span>
+    <span class="hall-of-fame__authors">Team DFAI — Minhyuk Jo, Hangguk Cho, and Juhyeon Han</span>
+    <span class="hall-of-fame__meta">School of Cybersecurity, Korea University</span>
+    <span class="hall-of-fame__cta">Read the paper</span>
+  </a>
+</section>
+
 # Secure AI Systems
 
 *Graduate course · Department of Information Security, Korea University · Fall 2026 (first offering)*

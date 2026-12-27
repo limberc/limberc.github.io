@@ -78,3 +78,177 @@
   margin-bottom: 0.5rem;
 }
 
+.hall-of-fame {
+  margin: 1.5rem 0 2rem;
+  padding: 1.15rem 1.2rem 1.25rem;
+  background: linear-gradient(180deg, #fff8e8 0%, #fffdf8 100%);
+  border: 1px solid #e2c27a;
+  border-left: 6px solid #c5922c;
+  border-radius: 6px;
+  box-shadow: 0 8px 22px rgba(140, 98, 20, 0.12);
+}
+
+.page__content .hall-of-fame__heading {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0;
+  border-bottom: 0;
+  color: #6b4a12;
+  font-size: 1.45em;
+  line-height: 1.25;
+}
+
+.hall-of-fame__eyebrow {
+  margin: 0 0 0.35rem !important;
+  color: #8a6418;
+  font-size: 0.78em !important;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.page__content a.hall-of-fame__card {
+  display: block;
+  padding: 1rem 1.05rem 1.1rem;
+  color: inherit;
+  text-decoration: none;
+  background: #fff;
+  border: 1px solid #ead7a4;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(107, 74, 18, 0.08);
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out, transform 0.2s ease-in-out;
+
+  &:hover,
+  &:focus-visible {
+    color: inherit;
+    text-decoration: none;
+    border-color: #c5922c;
+    box-shadow: 0 6px 16px rgba(140, 98, 20, 0.16);
+    transform: translateY(-1px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid #2f7f93;
+    outline-offset: 3px;
+  }
+}
+
+.hall-of-fame__award,
+.hall-of-fame__authors,
+.hall-of-fame__meta {
+  display: block;
+}
+
+.hall-of-fame__award {
+  margin-bottom: 0.4rem;
+  color: #8a6418;
+  font-size: 0.82em;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.hall-of-fame__paper-title {
+  display: block;
+  margin-bottom: 0.45rem;
+  color: #2f3b40;
+  font-size: 1.2em;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hall-of-fame__authors {
+  color: #3d4a50;
+  font-size: 0.98em;
+}
+
+.hall-of-fame__meta {
+  margin-top: 0.15rem;
+  color: #5d6a70;
+  font-size: 0.9em;
+}
+
+.hall-of-fame__cta {
+  display: inline-block;
+  margin-top: 0.9rem;
+  padding: 0.5em 1em;
+  color: #fff;
+  font-size: 0.95em;
+  font-weight: 700;
+  background-color: #2f7f93;
+  border-radius: 4px;
+}
+
+.page__content a.hall-of-fame__card:hover .hall-of-fame__cta,
+.page__content a.hall-of-fame__card:focus-visible .hall-of-fame__cta {
+  background-color: #246373;
+}
+
+.hall-of-fame--page {
+  margin-top: 0.5rem;
+}
+
+.hall-of-fame-page__back {
+  margin-bottom: 0.75rem !important;
+}
+
+.hall-of-fame-page__authors,
+.hall-of-fame-page__affiliation,
+.hall-of-fame-page__course {
+  margin-bottom: 0.25rem !important;
+}
+
+.hall-of-fame-page__authors {
+  font-weight: 700;
+}
+
+.hall-of-fame-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0 !important;
+}
+
+.page__content a.hall-of-fame-page__download {
+  color: #2f7f93 !important;
+  background-color: #fff;
+  border: 1px solid #2f7f93 !important;
+}
+
+.page__content a.hall-of-fame-page__download:hover {
+  color: #fff !important;
+  background-color: #2f7f93;
+}
+
+.hall-of-fame__pdf {
+  display: block;
+  width: 100%;
+  height: 80vh;
+  min-height: 520px;
+  margin: 1.25rem 0 0.75rem;
+  border: 1px solid var(--global-border-color);
+  border-radius: 4px;
+  background: #f7f7f7;
+}
+
+.hall-of-fame-page__fallback {
+  font-size: 0.92em;
+}
+
+@media screen and (max-width: $small) {
+  .hall-of-fame {
+    padding: 1rem 0.9rem 1.05rem;
+  }
+
+  .page__content .hall-of-fame__heading {
+    font-size: 1.25em;
+  }
+
+  .hall-of-fame__paper-title {
+    font-size: 1.08em;
+  }
+
+  .hall-of-fame__pdf {
+    height: 70vh;
+    min-height: 420px;
+  }
+}
+
